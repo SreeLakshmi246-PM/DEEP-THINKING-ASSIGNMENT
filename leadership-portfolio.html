@@ -1,0 +1,1383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Leadership Portfolio — Rajan Iyer · March 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    --ink: #1a1410;
+    --ink-60: rgba(26,20,16,0.60);
+    --ink-30: rgba(26,20,16,0.30);
+    --ink-10: rgba(26,20,16,0.10);
+    --cream: #f7f4ef;
+    --cream-dark: #ede8e0;
+    --warm-white: #fdfbf8;
+    --amber: #c8601a;
+    --amber-light: #f5dcc8;
+    --green: #2d6a4f;
+    --green-light: #d1e8dd;
+    --red: #a8291e;
+    --red-light: #f5d5d2;
+    --gold: #b8902a;
+    --rule: #d4cfc7;
+    --page-max: 860px;
+    --section-gap: 3.5rem;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { font-size: 16px; scroll-behavior: smooth; }
+
+  body {
+    background: var(--cream);
+    color: var(--ink);
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 300;
+    line-height: 1.65;
+    min-height: 100vh;
+  }
+
+  /* ── PAGE CHROME ── */
+  .page-bg {
+    background: var(--cream);
+    background-image:
+      radial-gradient(ellipse 80% 50% at 50% -10%, rgba(200,96,26,0.06) 0%, transparent 70%),
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='4' height='4'%3E%3Crect width='4' height='4' fill='%23f7f4ef'/%3E%3Ccircle cx='1' cy='1' r='0.5' fill='rgba(26,20,16,0.04)'/%3E%3C/svg%3E");
+    min-height: 100vh;
+    padding: 0 0 6rem 0;
+  }
+
+  /* ── IDENTITY HEADER ── */
+  .identity-bar {
+    background: var(--ink);
+    color: var(--cream);
+    padding: 2.25rem 2rem 2rem;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .identity-bar::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: 
+      radial-gradient(ellipse 60% 120% at 90% 50%, rgba(200,96,26,0.18) 0%, transparent 60%),
+      radial-gradient(ellipse 40% 80% at -10% 50%, rgba(184,144,42,0.10) 0%, transparent 60%);
+    pointer-events: none;
+  }
+
+  .identity-inner {
+    max-width: var(--page-max);
+    margin: 0 auto;
+    position: relative;
+    z-index: 1;
+  }
+
+  .identity-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 2rem;
+    flex-wrap: wrap;
+  }
+
+  .identity-left {}
+
+  .identity-eyebrow {
+    font-family: 'DM Mono', monospace;
+    font-size: 0.65rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: rgba(247,244,239,0.45);
+    margin-bottom: 0.5rem;
+  }
+
+  .identity-name {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2rem, 5vw, 2.8rem);
+    font-weight: 700;
+    line-height: 1.1;
+    color: var(--cream);
+    letter-spacing: -0.02em;
+  }
+
+  .identity-role {
+    font-size: 0.9rem;
+    color: rgba(247,244,239,0.65);
+    margin-top: 0.35rem;
+    font-weight: 300;
+  }
+
+  .identity-right {
+    text-align: right;
+    flex-shrink: 0;
+  }
+
+  .identity-month {
+    font-family: 'Playfair Display', serif;
+    font-size: 1rem;
+    font-style: italic;
+    color: rgba(247,244,239,0.6);
+  }
+
+  .identity-org {
+    font-family: 'DM Mono', monospace;
+    font-size: 0.7rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--amber);
+    margin-top: 0.3rem;
+  }
+
+  .identity-uid {
+    font-family: 'DM Mono', monospace;
+    font-size: 0.62rem;
+    color: rgba(247,244,239,0.3);
+    letter-spacing: 0.08em;
+    margin-top: 1.25rem;
+    padding-top: 0.85rem;
+    border-top: 1px solid rgba(247,244,239,0.12);
+  }
+
+  /* ── SIGNAL SECTION ── */
+  .signal-section {
+    background: var(--ink);
+    padding: 0 2rem 2.5rem;
+  }
+
+  .signal-inner {
+    max-width: var(--page-max);
+    margin: 0 auto;
+  }
+
+  .signal-divider {
+    height: 1px;
+    background: rgba(247,244,239,0.12);
+    margin-bottom: 2rem;
+  }
+
+  .signal-block {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 2rem;
+    align-items: center;
+  }
+
+  .signal-headline {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1.2rem, 3vw, 1.6rem);
+    font-style: italic;
+    font-weight: 400;
+    color: var(--cream);
+    line-height: 1.4;
+    max-width: 580px;
+  }
+
+  .signal-headline strong {
+    font-style: normal;
+    font-weight: 600;
+    color: #f0c080;
+  }
+
+  .signal-score-cluster {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 0.5rem;
+    flex-shrink: 0;
+  }
+
+  .signal-score-ring {
+    position: relative;
+    width: 88px;
+    height: 88px;
+  }
+
+  .signal-score-ring svg {
+    transform: rotate(-90deg);
+  }
+
+  .signal-score-number {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .signal-score-number .num {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: var(--cream);
+    line-height: 1;
+  }
+
+  .signal-score-number .denom {
+    font-family: 'DM Mono', monospace;
+    font-size: 0.6rem;
+    color: rgba(247,244,239,0.4);
+  }
+
+  .signal-pace {
+    font-family: 'DM Mono', monospace;
+    font-size: 0.65rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--amber);
+    padding: 0.25rem 0.6rem;
+    border: 1px solid rgba(200,96,26,0.4);
+    border-radius: 3px;
+  }
+
+  /* ── MAIN CONTENT ── */
+  .main-content {
+    max-width: var(--page-max);
+    margin: 0 auto;
+    padding: 0 2rem;
+  }
+
+  /* ── SECTION ANATOMY ── */
+  .portfolio-section {
+    padding-top: var(--section-gap);
+  }
+
+  .section-header {
+    display: flex;
+    align-items: baseline;
+    gap: 0.75rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .section-number {
+    font-family: 'DM Mono', monospace;
+    font-size: 0.65rem;
+    color: var(--ink-30);
+    letter-spacing: 0.1em;
+    flex-shrink: 0;
+    padding-top: 0.1rem;
+  }
+
+  .section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: var(--ink);
+    letter-spacing: -0.01em;
+  }
+
+  .section-rule {
+    height: 1px;
+    background: var(--rule);
+    margin-bottom: 1.5rem;
+  }
+
+  /* ── NARRATIVE BLOCK ── */
+  .narrative {
+    font-size: 0.975rem;
+    line-height: 1.75;
+    color: var(--ink);
+    font-weight: 300;
+    max-width: 680px;
+    margin-bottom: 1.75rem;
+  }
+
+  .narrative em {
+    font-style: italic;
+    color: var(--ink);
+  }
+
+  /* ── CONTRIBUTION SECTION ── */
+  .contribution-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .stat-card {
+    background: var(--warm-white);
+    border: 1px solid var(--rule);
+    padding: 1.25rem 1.4rem;
+    border-radius: 4px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .stat-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0;
+    width: 3px;
+    height: 100%;
+    background: var(--amber);
+  }
+
+  .stat-card-label {
+    font-family: 'DM Mono', monospace;
+    font-size: 0.62rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--ink-60);
+    margin-bottom: 0.5rem;
+  }
+
+  .stat-card-value {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.2rem;
+    font-weight: 700;
+    line-height: 1;
+    color: var(--ink);
+    letter-spacing: -0.03em;
+  }
+
+  .stat-card-value span {
+    font-size: 1rem;
+    font-weight: 400;
+    color: var(--ink-60);
+    letter-spacing: 0;
+    font-family: 'DM Sans', sans-serif;
+    margin-left: 0.25rem;
+  }
+
+  .stat-card-sub {
+    font-size: 0.78rem;
+    color: var(--ink-60);
+    margin-top: 0.4rem;
+    font-weight: 300;
+  }
+
+  /* Delivery breakdown bar */
+  .delivery-bar {
+    margin-top: 1rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .delivery-bar-label {
+    display: flex;
+    justify-content: space-between;
+    font-family: 'DM Mono', monospace;
+    font-size: 0.62rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--ink-60);
+    margin-bottom: 0.5rem;
+  }
+
+  .delivery-bar-track {
+    height: 8px;
+    background: var(--ink-10);
+    border-radius: 4px;
+    overflow: hidden;
+    display: flex;
+    gap: 2px;
+  }
+
+  .delivery-bar-fill {
+    height: 100%;
+    border-radius: 4px;
+    transition: width 1s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .bar-delivered { background: var(--ink); }
+  .bar-inprogress { background: var(--amber); opacity: 0.6; }
+  .bar-pending { background: var(--gold); opacity: 0.5; }
+  .bar-notstarted { background: var(--ink-30); }
+
+  .delivery-legend {
+    display: flex;
+    gap: 1.25rem;
+    margin-top: 0.6rem;
+    flex-wrap: wrap;
+  }
+
+  .legend-item {
+    display: flex;
+    align-items: center;
+    gap: 0.35rem;
+    font-size: 0.72rem;
+    color: var(--ink-60);
+  }
+
+  .legend-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 2px;
+    flex-shrink: 0;
+  }
+
+  /* IP Commits log */
+  .ip-log {
+    border-top: 1px solid var(--rule);
+    margin-top: 1.5rem;
+  }
+
+  .ip-log-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 0 0.75rem;
+  }
+
+  .ip-log-title {
+    font-family: 'DM Mono', monospace;
+    font-size: 0.65rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--ink-60);
+  }
+
+  .ip-log-count {
+    font-family: 'Playfair Display', serif;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--ink);
+  }
+
+  .ip-commit-item {
+    display: flex;
+    gap: 0.85rem;
+    padding: 0.6rem 0;
+    border-bottom: 1px solid var(--ink-10);
+    align-items: flex-start;
+  }
+
+  .ip-commit-date {
+    font-family: 'DM Mono', monospace;
+    font-size: 0.62rem;
+    color: var(--ink-30);
+    letter-spacing: 0.05em;
+    flex-shrink: 0;
+    padding-top: 0.15rem;
+    min-width: 42px;
+  }
+
+  .ip-commit-text {
+    font-size: 0.82rem;
+    color: var(--ink);
+    font-weight: 300;
+    line-height: 1.5;
+  }
+
+  /* ── CAPABILITY SECTION ── */
+  .axis-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 0.85rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .axis-row {
+    display: grid;
+    grid-template-columns: 140px 1fr 36px;
+    gap: 1rem;
+    align-items: center;
+  }
+
+  .axis-label {
+    font-size: 0.82rem;
+    color: var(--ink);
+    font-weight: 400;
+    text-align: right;
+  }
+
+  .axis-bar-track {
+    height: 10px;
+    background: var(--ink-10);
+    border-radius: 5px;
+    position: relative;
+    overflow: visible;
+  }
+
+  .axis-bar-fill {
+    height: 100%;
+    border-radius: 5px;
+    transition: width 1.2s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+  }
+
+  .axis-bar-fill.above { background: var(--ink); }
+  .axis-bar-fill.below { background: var(--amber); }
+
+  /* Threshold marker at 60 */
+  .threshold-marker {
+    position: absolute;
+    top: -4px;
+    left: 60%;
+    width: 2px;
+    height: 18px;
+    background: var(--amber);
+    border-radius: 1px;
+    z-index: 2;
+  }
+
+  .threshold-marker::after {
+    content: 'V3 min';
+    position: absolute;
+    top: -14px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-family: 'DM Mono', monospace;
+    font-size: 0.52rem;
+    color: var(--amber);
+    white-space: nowrap;
+    letter-spacing: 0.05em;
+  }
+
+  .axis-score {
+    font-family: 'Playfair Display', serif;
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: var(--ink);
+    text-align: right;
+  }
+
+  .axis-score.gap { color: var(--amber); }
+
+  .axis-gap-note {
+    font-size: 0.75rem;
+    color: var(--amber);
+    font-style: italic;
+    margin-top: 0.25rem;
+    padding-left: 154px;
+  }
+
+  /* ── KPI SECTION ── */
+  .kpi-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 1rem;
+  }
+
+  .kpi-table th {
+    font-family: 'DM Mono', monospace;
+    font-size: 0.6rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--ink-60);
+    font-weight: 400;
+    padding: 0 0.75rem 0.6rem 0;
+    text-align: left;
+    border-bottom: 1px solid var(--rule);
+  }
+
+  .kpi-table th:last-child { text-align: right; padding-right: 0; }
+
+  .kpi-table td {
+    padding: 0.7rem 0.75rem 0.7rem 0;
+    border-bottom: 1px solid var(--ink-10);
+    font-size: 0.82rem;
+    vertical-align: middle;
+  }
+
+  .kpi-table td:last-child { text-align: right; padding-right: 0; }
+
+  .kpi-label { font-weight: 400; color: var(--ink); }
+
+  .kpi-figures {
+    font-family: 'DM Mono', monospace;
+    font-size: 0.75rem;
+    color: var(--ink-60);
+  }
+
+  .kpi-badge {
+    display: inline-block;
+    font-family: 'DM Mono', monospace;
+    font-size: 0.6rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    padding: 0.2rem 0.5rem;
+    border-radius: 3px;
+  }
+
+  .kpi-badge.hit { background: var(--green-light); color: var(--green); }
+  .kpi-badge.miss { background: var(--red-light); color: var(--red); }
+  .kpi-badge.partial { background: var(--amber-light); color: var(--amber); }
+  .kpi-badge.pending { background: var(--cream-dark); color: var(--ink-60); }
+
+  .kpi-verify {
+    font-family: 'DM Mono', monospace;
+    font-size: 0.6rem;
+    color: var(--ink-30);
+  }
+
+  .kpi-verify.verified { color: var(--green); }
+
+  /* ── CONSTRAINTS SECTION ── */
+  .constraint-summary-row {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+    margin-bottom: 1.75rem;
+  }
+
+  .constraint-stat {
+    background: var(--warm-white);
+    border: 1px solid var(--rule);
+    border-radius: 4px;
+    padding: 1rem 1.2rem;
+    text-align: center;
+  }
+
+  .constraint-stat-value {
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--ink);
+    line-height: 1;
+  }
+
+  .constraint-stat-label {
+    font-family: 'DM Mono', monospace;
+    font-size: 0.6rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--ink-60);
+    margin-top: 0.3rem;
+  }
+
+  .constraint-type-pills {
+    display: flex;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+    margin-bottom: 1.5rem;
+  }
+
+  .constraint-pill {
+    font-family: 'DM Mono', monospace;
+    font-size: 0.62rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    padding: 0.3rem 0.65rem;
+    border-radius: 100px;
+    border: 1px solid var(--rule);
+    color: var(--ink-60);
+    background: var(--warm-white);
+  }
+
+  .constraint-pill.has-count {
+    border-color: var(--ink-30);
+    color: var(--ink);
+  }
+
+  .constraint-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .constraint-item {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    gap: 0.85rem;
+    padding: 0.8rem 0;
+    border-bottom: 1px solid var(--ink-10);
+    align-items: flex-start;
+  }
+
+  .constraint-type-tag {
+    font-family: 'DM Mono', monospace;
+    font-size: 0.58rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--ink-60);
+    padding-top: 0.18rem;
+    flex-shrink: 0;
+    min-width: 72px;
+  }
+
+  .constraint-desc {
+    font-size: 0.8rem;
+    color: var(--ink);
+    font-weight: 300;
+    line-height: 1.5;
+  }
+
+  .constraint-status {
+    font-family: 'DM Mono', monospace;
+    font-size: 0.58rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    flex-shrink: 0;
+    padding-top: 0.18rem;
+  }
+
+  .constraint-status.resolved { color: var(--green); }
+  .constraint-status.open { color: var(--amber); }
+
+  /* ── CAREER TRAJECTORY ── */
+  .runway-section {}
+
+  .runway-container {
+    margin: 1.5rem 0;
+    position: relative;
+    padding: 1.5rem 0;
+  }
+
+  .runway-track {
+    position: relative;
+    height: 4px;
+    background: var(--rule);
+    border-radius: 2px;
+    margin: 2.5rem 0 1.5rem;
+  }
+
+  .runway-track-filled {
+    position: absolute;
+    left: 0; top: 0; bottom: 0;
+    background: var(--ink);
+    border-radius: 2px;
+    width: 30%; /* V2 is at ~30% of the journey */
+  }
+
+  .runway-node {
+    position: absolute;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0;
+  }
+
+  .runway-dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    border: 2px solid var(--ink);
+    background: var(--cream);
+    position: relative;
+    z-index: 2;
+  }
+
+  .runway-dot.achieved { background: var(--ink); }
+  .runway-dot.current { background: var(--amber); border-color: var(--amber); width: 16px; height: 16px; }
+  .runway-dot.projected { background: var(--cream); border-color: var(--amber); border-style: dashed; }
+  .runway-dot.future { background: var(--cream); border-color: var(--rule); }
+
+  .runway-label-above {
+    position: absolute;
+    bottom: calc(100% + 10px);
+    white-space: nowrap;
+    font-family: 'DM Mono', monospace;
+    font-size: 0.65rem;
+    letter-spacing: 0.08em;
+    font-weight: 500;
+    color: var(--ink);
+  }
+
+  .runway-label-above.current { color: var(--amber); }
+  .runway-label-above.projected { color: var(--amber); }
+  .runway-label-above.future { color: var(--ink-30); }
+
+  .runway-label-below {
+    position: absolute;
+    top: calc(100% + 8px);
+    white-space: nowrap;
+    font-family: 'DM Mono', monospace;
+    font-size: 0.58rem;
+    color: var(--ink-60);
+    letter-spacing: 0.05em;
+  }
+
+  .runway-label-below.projected { color: var(--amber); }
+
+  .runway-ahead-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    background: var(--ink);
+    color: var(--cream);
+    font-family: 'DM Mono', monospace;
+    font-size: 0.62rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    padding: 0.35rem 0.85rem;
+    border-radius: 100px;
+    margin-bottom: 1.5rem;
+  }
+
+  .runway-ahead-badge .dot {
+    width: 6px; height: 6px;
+    border-radius: 50%;
+    background: var(--amber);
+  }
+
+  .gap-drivers {
+    margin-top: 1.5rem;
+    padding: 1.25rem 1.4rem;
+    background: var(--amber-light);
+    border-left: 3px solid var(--amber);
+    border-radius: 0 4px 4px 0;
+  }
+
+  .gap-drivers-title {
+    font-family: 'DM Mono', monospace;
+    font-size: 0.6rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--amber);
+    margin-bottom: 0.6rem;
+  }
+
+  .gap-driver-item {
+    font-size: 0.8rem;
+    color: var(--ink);
+    font-weight: 300;
+    line-height: 1.6;
+    display: flex;
+    gap: 0.5rem;
+    align-items: flex-start;
+  }
+
+  .gap-driver-item::before {
+    content: '→';
+    color: var(--amber);
+    flex-shrink: 0;
+    font-family: 'DM Mono', monospace;
+  }
+
+  /* ── SECTION DIVIDERS ── */
+  .section-divider {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    gap: 1rem;
+    margin: 3.5rem 0 0;
+  }
+
+  .section-divider-line {
+    height: 1px;
+    background: var(--rule);
+  }
+
+  .section-divider-label {
+    font-family: 'DM Mono', monospace;
+    font-size: 0.55rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--ink-30);
+    white-space: nowrap;
+  }
+
+  /* ── FOOTER ── */
+  .portfolio-footer {
+    max-width: var(--page-max);
+    margin: 5rem auto 0;
+    padding: 2rem 2rem 0;
+    border-top: 1px solid var(--rule);
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+
+  .footer-left {
+    font-family: 'DM Mono', monospace;
+    font-size: 0.62rem;
+    letter-spacing: 0.08em;
+    color: var(--ink-30);
+    line-height: 1.8;
+  }
+
+  .footer-right {
+    font-family: 'Playfair Display', serif;
+    font-size: 0.9rem;
+    font-style: italic;
+    color: var(--ink-30);
+  }
+
+  /* ── NAV ── */
+  .month-nav {
+    max-width: var(--page-max);
+    margin: 0 auto;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: var(--ink);
+    color: rgba(247,244,239,0.4);
+    font-family: 'DM Mono', monospace;
+    font-size: 0.65rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+  }
+
+  .month-nav-btn {
+    cursor: pointer;
+    color: rgba(247,244,239,0.5);
+    transition: color 0.2s;
+  }
+
+  .month-nav-btn:hover { color: var(--cream); }
+
+  .month-nav-current { color: var(--cream); }
+
+  /* Animations */
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(12px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .identity-bar, .signal-section { animation: fadeUp 0.5s ease both; }
+  .portfolio-section { animation: fadeUp 0.6s ease both; }
+  .portfolio-section:nth-child(2) { animation-delay: 0.1s; }
+  .portfolio-section:nth-child(3) { animation-delay: 0.15s; }
+  .portfolio-section:nth-child(4) { animation-delay: 0.2s; }
+  .portfolio-section:nth-child(5) { animation-delay: 0.25s; }
+  .portfolio-section:nth-child(6) { animation-delay: 0.3s; }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 600px) {
+    .signal-block { grid-template-columns: 1fr; }
+    .signal-score-cluster { align-items: flex-start; flex-direction: row; align-items: center; }
+    .contribution-grid { grid-template-columns: 1fr; }
+    .axis-row { grid-template-columns: 100px 1fr 32px; gap: 0.65rem; }
+    .axis-label { font-size: 0.75rem; }
+    .constraint-summary-row { grid-template-columns: 1fr 1fr; }
+    .identity-top { flex-direction: column; }
+    .identity-right { text-align: left; }
+    .kpi-table .kpi-verify { display: none; }
+  }
+
+  /* Utility */
+  .delta-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.25rem;
+    font-family: 'DM Mono', monospace;
+    font-size: 0.65rem;
+    padding: 0.15rem 0.5rem;
+    border-radius: 3px;
+    background: var(--green-light);
+    color: var(--green);
+    margin-left: 0.75rem;
+    vertical-align: middle;
+    letter-spacing: 0.05em;
+  }
+</style>
+</head>
+
+<body>
+<div class="page-bg">
+
+  <!-- Identity Header -->
+  <div class="identity-bar">
+    <div class="identity-inner">
+      <div class="identity-top">
+        <div class="identity-left">
+          <div class="identity-eyebrow">Leadership Portfolio · PDGMS</div>
+          <div class="identity-name">Rajan Iyer</div>
+          <div class="identity-role">Production Planning Lead — Sterile Injectables &nbsp;·&nbsp; Facility 3 Commercialization</div>
+        </div>
+        <div class="identity-right">
+          <div class="identity-month">March 2026</div>
+          <div class="identity-org">Vayura Lifesciences</div>
+          <div class="identity-uid">UID: PDGMS-EMP-00512 &nbsp;·&nbsp; Portfolio PF-2026-03-00512 &nbsp;·&nbsp; Generated Apr 2, 2026</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Signal Section -->
+  <div class="signal-section">
+    <div class="signal-inner">
+      <div class="signal-divider"></div>
+      <div class="signal-block">
+        <div class="signal-headline">
+          <strong>Strongest month since joining.</strong> Composite score jumped from 64 to 71 — driven by a breakthrough in Facility 3 batch validation. Tracking <em>ahead of plan</em> for V3.
+        </div>
+        <div class="signal-score-cluster">
+          <div class="signal-score-ring">
+            <svg width="88" height="88" viewBox="0 0 88 88">
+              <circle cx="44" cy="44" r="36" fill="none" stroke="rgba(247,244,239,0.12)" stroke-width="7"/>
+              <circle cx="44" cy="44" r="36" fill="none" stroke="#c8601a" stroke-width="7"
+                stroke-dasharray="226.2" stroke-dashoffset="67.9"
+                stroke-linecap="round"/>
+            </svg>
+            <div class="signal-score-number">
+              <span class="num">71</span>
+              <span class="denom">/100</span>
+            </div>
+          </div>
+          <div class="signal-pace">↑ Ahead of plan</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Content -->
+  <div class="main-content">
+
+    <!-- §1 Contribution Highlights -->
+    <div class="portfolio-section">
+      <div class="section-header">
+        <span class="section-number">01</span>
+        <span class="section-title">Contribution Highlights</span>
+      </div>
+      <div class="section-rule"></div>
+
+      <p class="narrative">
+        Rajan shipped <strong>16 of 20 deliverables</strong> — his highest completion rate since the Facility 3 program launched. The process validation protocol was the critical win: it had been cycling between regulatory affairs and QA since December, and Rajan broke the logjam by organising a joint review session with both teams instead of sequential sign-offs. He created <strong>7 original work items</strong> this month, including the deviation investigation SOP that the Head of Quality has now mandated as the standard across all three manufacturing facilities.
+      </p>
+
+      <div class="contribution-grid">
+        <div class="stat-card">
+          <div class="stat-card-label">Deliverables Shipped</div>
+          <div class="stat-card-value">16<span>of 20</span></div>
+          <div class="stat-card-sub">QA-verified and confirmed</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-card-label">Original Work Created</div>
+          <div class="stat-card-value">7<span>items</span></div>
+          <div class="stat-card-sub">SOPs, protocols, analyses</div>
+        </div>
+      </div>
+
+      <div class="delivery-bar">
+        <div class="delivery-bar-label">
+          <span>Delivery breakdown — 20 tickets total</span>
+          <span>80% complete</span>
+        </div>
+        <div class="delivery-bar-track">
+          <div class="delivery-bar-fill bar-delivered" style="width: 80%"></div>
+          <div class="delivery-bar-fill bar-inprogress" style="width: 10%"></div>
+          <div class="delivery-bar-fill bar-pending" style="width: 5%"></div>
+          <div class="delivery-bar-fill bar-notstarted" style="width: 5%"></div>
+        </div>
+        <div class="delivery-legend">
+          <div class="legend-item"><div class="legend-dot bar-delivered" style="background:var(--ink)"></div> Delivered (16)</div>
+          <div class="legend-item"><div class="legend-dot" style="background:var(--amber);opacity:0.7"></div> In Progress (2)</div>
+          <div class="legend-item"><div class="legend-dot" style="background:var(--gold);opacity:0.6"></div> Awaiting Review (1)</div>
+          <div class="legend-item"><div class="legend-dot bar-notstarted" style="background:var(--ink-30)"></div> Not Started (1)</div>
+        </div>
+      </div>
+
+      <div class="ip-log">
+        <div class="ip-log-header">
+          <span class="ip-log-title">Original Work — Knowledge Commits</span>
+          <span class="ip-log-count">7 this month</span>
+        </div>
+        <div class="ip-commit-item">
+          <span class="ip-commit-date">Mar 5</span>
+          <span class="ip-commit-text">Process validation protocol — lyophilized injectable line (3 product families, 12 SKUs)</span>
+        </div>
+        <div class="ip-commit-item">
+          <span class="ip-commit-date">Mar 9</span>
+          <span class="ip-commit-text">Batch record template — sterile fill-finish operations with in-process control checkpoints</span>
+        </div>
+        <div class="ip-commit-item">
+          <span class="ip-commit-date">Mar 14</span>
+          <span class="ip-commit-text">Deviation investigation SOP — root cause analysis workflow for OOS results in sterile manufacturing</span>
+        </div>
+        <div class="ip-commit-item">
+          <span class="ip-commit-date">Mar 18</span>
+          <span class="ip-commit-text">Equipment qualification matrix — IQ/OQ/PQ status tracker for 14 critical equipment items in Facility 3</span>
+        </div>
+        <div class="ip-commit-item">
+          <span class="ip-commit-date">Mar 22</span>
+          <span class="ip-commit-text">Environmental monitoring trend analysis — 6-month particulate and viable data for Grade A/B cleanrooms</span>
+        </div>
+        <div class="ip-commit-item">
+          <span class="ip-commit-date">Mar 26</span>
+          <span class="ip-commit-text">Vendor qualification checklist — raw material and primary packaging supplier audit framework</span>
+        </div>
+        <div class="ip-commit-item">
+          <span class="ip-commit-date">Mar 29</span>
+          <span class="ip-commit-text">Yield optimization report — identified 8% fill-weight variance in vial line 2, proposed nozzle recalibration</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- §2 Capability Growth -->
+    <div class="portfolio-section">
+      <div class="section-header">
+        <span class="section-number">02</span>
+        <span class="section-title">Capability Growth</span>
+      </div>
+      <div class="section-rule"></div>
+
+      <p class="narrative">
+        Delivery (80) and engagement (85) are Rajan's strongest areas — he ships consistently and participates in every organisational ritual. Original work (74) has been climbing steadily since he started creating reusable SOPs and templates that other teams adopt. The gap is in framework application (52) and process adoption (58) — both below the V3 threshold of 60. Rajan tends to solve production problems through direct technical troubleshooting rather than applying structured diagnostic frameworks. This is the main growth area for V3 readiness.
+      </p>
+
+      <div class="axis-grid">
+        <!-- Delivery -->
+        <div class="axis-row">
+          <div class="axis-label">Delivery</div>
+          <div class="axis-bar-track">
+            <div class="axis-bar-fill above" style="width: 80%"></div>
+            <div class="threshold-marker"></div>
+          </div>
+          <div class="axis-score">80</div>
+        </div>
+
+        <!-- Engagement / Rituals -->
+        <div class="axis-row">
+          <div class="axis-label">Engagement</div>
+          <div class="axis-bar-track">
+            <div class="axis-bar-fill above" style="width: 85%"></div>
+            <div class="threshold-marker"></div>
+          </div>
+          <div class="axis-score">85</div>
+        </div>
+
+        <!-- IP / Original Work -->
+        <div class="axis-row">
+          <div class="axis-label">Original Work</div>
+          <div class="axis-bar-track">
+            <div class="axis-bar-fill above" style="width: 74%"></div>
+            <div class="threshold-marker"></div>
+          </div>
+          <div class="axis-score">74</div>
+        </div>
+
+        <!-- KPI Impact -->
+        <div class="axis-row">
+          <div class="axis-label">KPI Impact</div>
+          <div class="axis-bar-track">
+            <div class="axis-bar-fill above" style="width: 68%"></div>
+            <div class="threshold-marker"></div>
+          </div>
+          <div class="axis-score">68</div>
+        </div>
+
+        <!-- Processes -->
+        <div class="axis-row">
+          <div class="axis-label">Process Adoption</div>
+          <div class="axis-bar-track">
+            <div class="axis-bar-fill below" style="width: 58%"></div>
+            <div class="threshold-marker"></div>
+          </div>
+          <div class="axis-score gap">58</div>
+        </div>
+
+        <!-- Frameworks -->
+        <div class="axis-row">
+          <div class="axis-label">Framework Use</div>
+          <div class="axis-bar-track">
+            <div class="axis-bar-fill below" style="width: 52%"></div>
+            <div class="threshold-marker"></div>
+          </div>
+          <div class="axis-score gap">52</div>
+        </div>
+      </div>
+
+      <div style="padding-left: 154px; margin-top: -0.25rem;">
+        <span style="font-size:0.75rem; color: var(--amber); font-style: italic;">Framework use and process adoption are below the V3 minimum (60). All other axes already exceed V3 thresholds.</span>
+      </div>
+    </div>
+
+    <!-- §3 KPI Impact -->
+    <div class="portfolio-section">
+      <div class="section-header">
+        <span class="section-number">03</span>
+        <span class="section-title">Target Performance</span>
+      </div>
+      <div class="section-rule"></div>
+
+      <p class="narrative">
+        3 of 5 KPI commitments verified and met. Equipment qualifications and SOP drafting exceeded targets — Rajan delivered 10 qualifications against a target of 8, and 7 SOPs against a target of 5. Batch success rate (88%) fell short of the 92% target, impacted by the HEPA filter delay and the compressed air system qualification gap. Deviation closure rate is unverified — TPM review pending.
+      </p>
+
+      <table class="kpi-table">
+        <thead>
+          <tr>
+            <th style="width: 40%">Target</th>
+            <th>Actual</th>
+            <th>Goal</th>
+            <th>Result</th>
+            <th>Verified</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="kpi-label">Batch Success Rate</td>
+            <td class="kpi-figures">88%</td>
+            <td class="kpi-figures">92%</td>
+            <td><span class="kpi-badge miss">Miss</span></td>
+            <td class="kpi-verify verified">✓</td>
+          </tr>
+          <tr>
+            <td class="kpi-label">Equipment Qualifications</td>
+            <td class="kpi-figures">10</td>
+            <td class="kpi-figures">8</td>
+            <td><span class="kpi-badge hit">Hit</span></td>
+            <td class="kpi-verify verified">✓</td>
+          </tr>
+          <tr>
+            <td class="kpi-label">SOPs Drafted &amp; Approved</td>
+            <td class="kpi-figures">7 docs</td>
+            <td class="kpi-figures">5 docs</td>
+            <td><span class="kpi-badge hit">Hit</span></td>
+            <td class="kpi-verify verified">✓</td>
+          </tr>
+          <tr>
+            <td class="kpi-label">Deviation Closure Rate</td>
+            <td class="kpi-figures">71%</td>
+            <td class="kpi-figures">80%</td>
+            <td><span class="kpi-badge miss">Miss</span></td>
+            <td class="kpi-verify">Pending</td>
+          </tr>
+          <tr>
+            <td class="kpi-label">Training Sessions Conducted</td>
+            <td class="kpi-figures">4</td>
+            <td class="kpi-figures">3</td>
+            <td><span class="kpi-badge hit">Hit</span></td>
+            <td class="kpi-verify verified">✓</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- §4 Constraint Patterns -->
+    <div class="portfolio-section">
+      <div class="section-header">
+        <span class="section-number">04</span>
+        <span class="section-title">What Got in the Way</span>
+      </div>
+      <div class="section-rule"></div>
+
+      <p class="narrative">
+        8 blockers raised, 5 resolved. Two patterns dominated this month: <strong>external dependencies</strong> (contract lab turnaround, vendor lead times) and <strong>approval bottlenecks</strong> (regulatory review cycles). The HEPA filter delay was the costliest — 2 failed batches and 11 days of investigation, caused by a 6-week vendor lead time with no safety stock. Rajan resolved the regulatory bottleneck by switching to joint review sessions, saving 3 weeks per protocol. The second shift supervisor vacancy remains open and is capping Facility 3 throughput at 60%.
+      </p>
+
+      <div class="constraint-summary-row">
+        <div class="constraint-stat">
+          <div class="constraint-stat-value">8</div>
+          <div class="constraint-stat-label">Raised</div>
+        </div>
+        <div class="constraint-stat">
+          <div class="constraint-stat-value">5</div>
+          <div class="constraint-stat-label">Resolved</div>
+        </div>
+        <div class="constraint-stat">
+          <div class="constraint-stat-value">3</div>
+          <div class="constraint-stat-label">Still Open</div>
+        </div>
+      </div>
+
+      <div class="constraint-type-pills">
+        <div class="constraint-pill has-count">Internal Support ×2</div>
+        <div class="constraint-pill has-count">Assumptions ×2</div>
+        <div class="constraint-pill has-count">Permissions ×2</div>
+        <div class="constraint-pill has-count">Talent ×1</div>
+        <div class="constraint-pill has-count">Budget ×1</div>
+      </div>
+
+      <div class="constraint-list">
+        <div class="constraint-item">
+          <span class="constraint-type-tag">Assumptions</span>
+          <span class="constraint-desc">HEPA filter replacement for Cleanroom 3B delayed — vendor lead time 6 weeks, 2 batches failed during the wait</span>
+          <span class="constraint-status resolved">Resolved</span>
+        </div>
+        <div class="constraint-item">
+          <span class="constraint-type-tag">Permissions</span>
+          <span class="constraint-desc">Regulatory affairs sequential review cycle adding 3 weeks to every protocol approval — resolved via joint review sessions</span>
+          <span class="constraint-status resolved">Resolved</span>
+        </div>
+        <div class="constraint-item">
+          <span class="constraint-type-tag">Assumptions</span>
+          <span class="constraint-desc">Compressed air system assumed qualified — DQ/IQ found incomplete during batch review, requiring unplanned qualification work</span>
+          <span class="constraint-status resolved">Resolved</span>
+        </div>
+        <div class="constraint-item">
+          <span class="constraint-type-tag">Int. Support</span>
+          <span class="constraint-desc">Contract testing lab turnaround on deviation root cause — 4 open deviations waiting 18+ days for results</span>
+          <span class="constraint-status open">Open</span>
+        </div>
+        <div class="constraint-item">
+          <span class="constraint-type-tag">Talent</span>
+          <span class="constraint-desc">Second shift supervisor vacancy — production planning limited to single shift since February, capping throughput at 60%</span>
+          <span class="constraint-status open">Open</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- §5 Career Trajectory -->
+    <div class="portfolio-section">
+      <div class="section-header">
+        <span class="section-number">05</span>
+        <span class="section-title">Career Trajectory</span>
+      </div>
+      <div class="section-rule"></div>
+
+      <p class="narrative">
+        Rajan is tracking ahead of plan for V3 (Program Lead) — projected February 2027, nearly <strong>3 months ahead</strong> of the planned May 2027 target. His delivery and original work scores already exceed V3 thresholds, which is unusual for someone 5 months into V2. The gap is framework application (52) and process adoption (58) — both below the 60 minimum. Consciously applying and documenting structured frameworks in daily work over the next 3–4 months would make him eligible well ahead of schedule.
+      </p>
+
+      <div class="runway-ahead-badge">
+        <span class="dot"></span>
+        3 months ahead of plan · V3 target Feb 2027
+      </div>
+
+      <!-- Runway timeline -->
+      <div class="runway-container">
+        <div class="runway-track">
+          <div class="runway-track-filled"></div>
+
+          <!-- V1 — achieved -->
+          <div class="runway-node" style="left: 0%;">
+            <div style="position:absolute; bottom: calc(100% + 10px); white-space:nowrap; font-family:'DM Mono',monospace; font-size:0.65rem; color:var(--ink); font-weight:500;">V1</div>
+            <div class="runway-dot achieved"></div>
+            <div style="position:absolute; top: calc(100% + 8px); white-space:nowrap; font-family:'DM Mono',monospace; font-size:0.58rem; color:var(--ink-60);">Aug 2024</div>
+          </div>
+
+          <!-- V2 — current -->
+          <div class="runway-node" style="left: 30%;">
+            <div style="position:absolute; bottom: calc(100% + 10px); white-space:nowrap; font-family:'DM Mono',monospace; font-size:0.65rem; color:var(--amber); font-weight:500;">V2 — Now</div>
+            <div class="runway-dot current"></div>
+            <div style="position:absolute; top: calc(100% + 8px); white-space:nowrap; font-family:'DM Mono',monospace; font-size:0.58rem; color:var(--ink-60);">5 months in</div>
+          </div>
+
+          <!-- V3 — projected -->
+          <div class="runway-node" style="left: 54%;">
+            <div style="position:absolute; bottom: calc(100% + 10px); white-space:nowrap; font-family:'DM Mono',monospace; font-size:0.65rem; color:var(--amber); font-weight:500;">V3 projected</div>
+            <div class="runway-dot projected"></div>
+            <div style="position:absolute; top: calc(100% + 8px); white-space:nowrap; font-family:'DM Mono',monospace; font-size:0.58rem; color:var(--amber);">Feb 2027 ↑ 3 mo early</div>
+          </div>
+
+          <!-- V4 -->
+          <div class="runway-node" style="left: 77%;">
+            <div style="position:absolute; bottom: calc(100% + 10px); white-space:nowrap; font-family:'DM Mono',monospace; font-size:0.65rem; color:var(--ink-30); font-weight:500;">V4</div>
+            <div class="runway-dot future"></div>
+            <div style="position:absolute; top: calc(100% + 8px); white-space:nowrap; font-family:'DM Mono',monospace; font-size:0.58rem; color:var(--ink-30);">Aug 2030</div>
+          </div>
+
+          <!-- V5 -->
+          <div class="runway-node" style="left: 100%;">
+            <div style="position:absolute; bottom: calc(100% + 10px); white-space:nowrap; font-family:'DM Mono',monospace; font-size:0.65rem; color:var(--ink-30); font-weight:500;">V5</div>
+            <div class="runway-dot future"></div>
+            <div style="position:absolute; top: calc(100% + 8px); white-space:nowrap; font-family:'DM Mono',monospace; font-size:0.58rem; color:var(--ink-30);">Aug 2036</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="gap-drivers">
+        <div class="gap-drivers-title">Two gaps to clear for V3</div>
+        <div class="gap-driver-item">Framework application score (52) — needs to reach 60. Structured diagnostic methods like 5-Why and First Principles are being applied informally; claiming and documenting them would lift this score within 2 months.</div>
+        <div class="gap-driver-item" style="margin-top:0.5rem;">Process adoption score (58) — needs to reach 60. Change control documentation and daily plan submission are already strong; filling the remaining 2 points requires consistent checklist use on new work.</div>
+      </div>
+    </div>
+
+  </div><!-- end main-content -->
+
+  <!-- Footer -->
+  <div class="portfolio-footer">
+    <div class="footer-left">
+      PDGMS-EMP-00512 · PF-2026-03-00512<br>
+      March 2026 · Vayura Lifesciences<br>
+      Every figure in this document is system-verified. No self-reported claims.
+    </div>
+    <div class="footer-right">Rajan Iyer · March 2026</div>
+  </div>
+
+</div><!-- end page-bg -->
+</body>
+</html>
